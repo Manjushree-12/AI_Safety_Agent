@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.vscode/
+
+backend/models/*.pth
+backend/models/*.gguf
